@@ -1,0 +1,15 @@
+# Python virtual environments
+.venv/
+.venv310/
+.venv312/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Nested git repositories excluded from parent repo
+quatum-Computer/quantum-CFT/
+quatum-Computer/quantum_cft_hackton/Shor-Algorithm/
